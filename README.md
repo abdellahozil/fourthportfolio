@@ -1,16 +1,32 @@
-# React + Vite
+# Portfolio – Abdellah
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bienvenue dans mon portfolio frontend 👋
 
-Currently, two official plugins are available:
+Ce projet présente mon travail en tant que **développeur Frontend**, mes compétences et mes projets.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠 Technologies
+- HTML
+- CSS
+- Tailwind CSS
+- JavaScript
+- React JS
+- Vite
 
-## React Compiler
+## 📌 À propos
+Je suis développeur frontend basé au Maroc, passionné par la création
+d’interfaces modernes, responsives et performantes avec React et Tailwind CSS.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Projets
+- Portfolio personnel (ce projet)
+- Autres projets frontend disponibles sur mon GitHub
 
-## Expanding the ESLint configuration
+## 🌐 Démo
+👉 Lien du site live : https://abdellahozil.github.io/fourthportfolio/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📥 Installation locale
+```bash
+git clone https://github.com/abdellahozil/fourthportfolio.git
+cd fourthportfolio
+npm install
+npm run dev
+
